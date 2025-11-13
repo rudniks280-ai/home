@@ -1,0 +1,5 @@
+.footer { background:#222; color:#eee; padding:24px 0; margin-top:20px; }
+.footer-inner { max-width:1200px; margin:0 auto; text-align:center; }
+.footer-inner h3 { color:#f4a261; margin-bottom:8px; }
+.small-links a { color:#ddd; margin:0 6px; }
+.copy { margin-top:10px; color:#999; font-size:13px; }

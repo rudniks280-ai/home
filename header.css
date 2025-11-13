@@ -1,0 +1,9 @@
+.hd { background: #222; color: #fff; position: sticky; top: 0; z-index: 50; }
+.hd-inner { max-width: 1200px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; }
+.logo { display:flex; align-items:center; gap:10px; font-weight:700; color:#f4a261; }
+.nav { display:flex; gap:18px; align-items:center; }
+.nav a { color:#fff; font-weight:600; }
+.contact-btn { background: #f4a261; color:#111; padding:8px 12px; border-radius:18px; }
+@media (max-width:700px) {
+  .nav { gap:10px; font-size:14px; }
+}
